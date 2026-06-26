@@ -430,7 +430,7 @@ def process_file(file_handle):
     original_user_data.to_excel(xlwriter, sheet_name='User Input')
     normed_user_data.to_excel(xlwriter, sheet_name='Normalized Data')
     #NOTE there is an option in the downloadable DensityX.py file (github) to switch on debugging, which writes all calculated values to excel file. This is not implemented in the online (Heroku) version.
-    xlwriter.save()
+    xlwriter.close()
 
     excel_file.seek(0)
 

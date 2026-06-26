@@ -27,7 +27,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['densityx.herokuapp.com',
                  'densityx-test-heroku-22.herokuapp.com',
-                 'localhost']
+                 'localhost',
+                 '127.0.0.1']
 
 
 # Application definition
@@ -114,8 +115,6 @@ LANGUAGE_CODE = 'en-us'
 TIME_ZONE = 'UTC'
 
 USE_I18N = True
-
-USE_L10N = True
 
 USE_TZ = True
 
