@@ -28,7 +28,8 @@ DEBUG = True
 ALLOWED_HOSTS = ['densityx.herokuapp.com',
                  'densityx-test-heroku-22.herokuapp.com',
                  'localhost',
-                 '127.0.0.1']
+                 '127.0.0.1',
+                 'densityx-heroku-26-98d7c9e32927.herokuapp.com']
 
 
 # Application definition
