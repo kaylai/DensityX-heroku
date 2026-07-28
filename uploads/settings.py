@@ -27,7 +27,14 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['densityx.herokuapp.com',
                  'densityx-test-heroku-22.herokuapp.com',
-                 'localhost']
+                 'localhost',
+                 '127.0.0.1',
+                 'densityx-heroku-26-98d7c9e32927.herokuapp.com']
+
+# Django 4.0+ checks the Origin header on secure (HTTPS) POSTs against this list.
+# Entries MUST include the scheme. Django 2.2 had no such check, hence the upgrade break.
+CSRF_TRUSTED_ORIGINS = ['https://densityx-heroku-26-98d7c9e32927.herokuapp.com',
+                        'https://densityx.herokuapp.com']
 
 
 # Application definition
@@ -114,8 +121,6 @@ LANGUAGE_CODE = 'en-us'
 TIME_ZONE = 'UTC'
 
 USE_I18N = True
-
-USE_L10N = True
 
 USE_TZ = True
 
